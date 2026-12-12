@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Travel & Tours | Unforgettable Holiday Packages from New Zealand</title>
+<meta name="description" content="Dream Travel & Tours crafts unforgettable holiday packages from New Zealand to Bali, Thailand, Fiji, Dubai, Europe and beyond. Real itineraries, honest pricing, 24/7 support.">
+<link rel="icon" href="images/logo.jpeg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="mobile-topbar">
+  <div class="mobile-topbar-left">
+    <img src="images/logo.jpeg" alt="Dream Travel & Tours logo">
+    <span class="logo-text">Dream<em>Travel</em></span>
+  </div>
+  <button id="sidebarToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+</div>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <img src="images/logo.jpeg" alt="Dream Travel & Tours logo">
+    <div class="logo-text">Dream<em>Travel</em><small>&amp; Tours</small></div>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="packages.html"><i class="fa-solid fa-suitcase-rolling"></i> Packages</a>
+    <a href="destinations.html"><i class="fa-solid fa-earth-asia"></i> Destinations</a>
+    <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+    <a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a>
+    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+  </nav>
+  <div class="sidebar-cta">
+    <a href="contact.html" class="btn btn-primary">Book Now</a>
+    <span class="phone"><i class="fa-solid fa-phone"></i> <a href="tel:+6498871234">+64 9 887 1234</a></span>
+  </div>
+</aside>
+
+<div class="site-name-bar">Dream<em>Travel</em> &amp; Tours</div>
+
+<section class="hero" style="background-image:linear-gradient(120deg, rgba(15,15,18,0.6), rgba(15,15,18,0.48) 55%, rgba(15,15,18,0.32) 100%), url('https://images.pexels.com/photos/34358440/pexels-photo-34358440.jpeg?auto=compress&cs=tinysrgb&w=1600');background-size:cover;background-position:center;">
+  <div class="container">
+    <div class="hero-inner">
+      <span class="eyebrow"><i class="fa-solid fa-plane-departure"></i> New Zealand's Trusted Holiday Specialist</span>
+      <h1>From <em>Dreaming</em> to Discovering</h1>
+      <p class="lead">Handpicked tour packages to Bali, Thailand, Fiji, Dubai, Europe and beyond — flights, hotels and experiences bundled into one easy price, with real support from real people.</p>
+      <div class="hero-actions">
+        <a href="packages.html" class="btn btn-primary">Explore Packages <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn btn-outline">Talk to an Expert</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">40+</div>
+          <div class="stat-label">Curated Destinations</div>
+        </div>
+        <div>
+          <div class="stat-num">12,000+</div>
+          <div class="stat-label">Happy Travellers</div>
+        </div>
+        <div>
+          <div class="stat-num">4.9/5</div>
+          <div class="stat-label">Average Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="finder-widget">
+    <div class="finder-tabs">
+      <button class="active">Packages</button>
+      <button>Flights Only</button>
+      <button>Custom Trip</button>
+    </div>
+    <div class="finder-fields">
+      <div class="finder-field finder-field-autocomplete">
+        <i class="fa-solid fa-location-dot"></i>
+        <div><label for="finderDestination">Destination</label><input type="text" id="finderDestination" class="value" placeholder="Where to?" autocomplete="off"></div>
+        <div class="finder-suggestions" id="finderSuggestions"></div>
+      </div>
+      <div class="finder-field">
+        <i class="fa-regular fa-calendar"></i>
+        <div><label for="finderDates">Travel Dates</label><input type="date" id="finderDates" class="value"></div>
+      </div>
+      <div class="finder-field">
+        <i class="fa-solid fa-users"></i>
+        <div><label for="finderTravellers">Travellers</label><input type="text" id="finderTravellers" class="value" value="2 Adults"></div>
+      </div>
+      <div class="finder-field">
+        <i class="fa-solid fa-sack-dollar"></i>
+        <div><label for="finderBudget">Budget</label><input type="text" id="finderBudget" class="value" value="Any budget"></div>
+      </div>
+      <a href="https://wa.me/64275540954?text=Hi%2C%20I%27d%20like%20help%20finding%20a%20holiday%20package." id="finderSearchBtn" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">Featured Packages</span>
+      <h2>Our Most-Loved <em>Holiday</em> Packages</h2>
+      <p>All-inclusive escapes with flights, stays and experiences bundled in — just pick your dream and go.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <div class="card pkg-card">
+        <div class="pkg-media theme-jungle" style="background-image:url('https://images.pexels.com/photos/15083318/pexels-photo-15083318.jpeg?auto=compress&cs=tinysrgb&w=800');">
+          <span class="pkg-badge">Honeymoon Pick</span>
+          <span class="pkg-price-tag">from NZ$1,399</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-dest">Bali, Indonesia</div>
+          <h3>Bali Bliss Escape</h3>
+          <div class="pkg-meta">
+            <span><i class="fa-regular fa-clock"></i> 6D / 5N</span>
+            <span><i class="fa-solid fa-users"></i> 2–8 travellers</span>
+          </div>
+          <p class="pkg-highlights">Ubud rice terraces, Seminyak beach clubs, a private pool villa and a traditional Balinese spa ritual.</p>
+          <div class="pkg-footer">
+            <span class="from">per person, twin share</span>
+            <a href="packages.html" class="btn btn-sm btn-outline-dark">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card pkg-card">
+        <div class="pkg-media theme-sunset" style="background-image:url('https://images.pexels.com/photos/30970845/pexels-photo-30970845.jpeg?auto=compress&cs=tinysrgb&w=800');">
+          <span class="pkg-badge">Best Value</span>
+          <span class="pkg-price-tag">from NZ$1,599</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-dest">Bangkok & Phuket, Thailand</div>
+          <h3>Thailand Explorer</h3>
+          <div class="pkg-meta">
+            <span><i class="fa-regular fa-clock"></i> 7D / 6N</span>
+            <span><i class="fa-solid fa-users"></i> 2–10 travellers</span>
+          </div>
+          <p class="pkg-highlights">Grand Palace tour, floating markets, a Phi Phi Island cruise and three nights beachside in Phuket.</p>
+          <div class="pkg-footer">
+            <span class="from">per person, twin share</span>
+            <a href="packages.html" class="btn btn-sm btn-outline-dark">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card pkg-card">
+        <div class="pkg-media theme-ocean" style="background-image:url('https://images.pexels.com/photos/26087992/pexels-photo-26087992.jpeg?auto=compress&cs=tinysrgb&w=800');">
+          <span class="pkg-badge">Honeymoon Pick</span>
+          <span class="pkg-price-tag">from NZ$1,299</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-dest">Fiji Islands</div>
+          <h3>Fiji Island Getaway</h3>
+          <div class="pkg-meta">
+            <span><i class="fa-regular fa-clock"></i> 5D / 4N</span>
+            <span><i class="fa-solid fa-users"></i> 2–6 travellers</span>
+          </div>
+          <p class="pkg-highlights">Overwater bure stay, snorkeling along the Coral Coast, an island-hopping cruise and a Fijian feast night.</p>
+          <div class="pkg-footer">
+            <span class="from">per person, twin share</span>
+            <a href="packages.html" class="btn btn-sm btn-outline-dark">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card pkg-card">
+        <div class="pkg-media theme-desert" style="background-image:url('https://images.pexels.com/photos/12352560/pexels-photo-12352560.jpeg?auto=compress&cs=tinysrgb&w=800');">
+          <span class="pkg-badge">Luxury</span>
+          <span class="pkg-price-tag">from NZ$2,199</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-dest">Dubai, UAE</div>
+          <h3>Dubai Desert & Skyline</h3>
+          <div class="pkg-meta">
+            <span><i class="fa-regular fa-clock"></i> 6D / 5N</span>
+            <span><i class="fa-solid fa-users"></i> 2–8 travellers</span>
+          </div>
+          <p class="pkg-highlights">Burj Khalifa & Dubai Mall, a desert safari with BBQ dinner, Palm Jumeirah and a day trip to Abu Dhabi.</p>
+          <div class="pkg-footer">
+            <span class="from">per person, twin share</span>
+            <a href="packages.html" class="btn btn-sm btn-outline-dark">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card pkg-card">
+        <div class="pkg-media theme-forest" style="background-image:url('https://images.pexels.com/photos/797727/pexels-photo-797727.jpeg?auto=compress&cs=tinysrgb&w=800');">
+          <span class="pkg-badge">Local Favourite</span>
+          <span class="pkg-price-tag">from NZ$1,499</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-dest">South Island, New Zealand</div>
+          <h3>NZ South Island Adventure</h3>
+          <div class="pkg-meta">
+            <span><i class="fa-regular fa-clock"></i> 6D / 5N</span>
+            <span><i class="fa-solid fa-users"></i> 2–12 travellers</span>
+          </div>
+          <p class="pkg-highlights">Milford Sound cruise, a Queenstown adventure pass, the Franz Josef glacier walk and the TranzAlpine scenic train.</p>
+          <div class="pkg-footer">
+            <span class="from">per person, twin share</span>
+            <a href="packages.html" class="btn btn-sm btn-outline-dark">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card pkg-card">
+        <div class="pkg-media theme-royal" style="background-image:url('https://images.pexels.com/photos/37405426/pexels-photo-37405426.jpeg?auto=compress&cs=tinysrgb&w=800');">
+          <span class="pkg-badge">Most Popular</span>
+          <span class="pkg-price-tag">from NZ$3,299</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-dest">Paris · Rome · Barcelona</div>
+          <h3>European Dream</h3>
+          <div class="pkg-meta">
+            <span><i class="fa-regular fa-clock"></i> 10D / 9N</span>
+            <span><i class="fa-solid fa-users"></i> 2–10 travellers</span>
+          </div>
+          <p class="pkg-highlights">Eiffel Tower & Seine cruise, a skip-the-line Colosseum tour, the Sagrada Família and 4-star central hotels throughout.</p>
+          <div class="pkg-footer">
+            <span class="from">per person, twin share</span>
+            <a href="packages.html" class="btn btn-sm btn-outline-dark">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top:50px;">
+      <a href="packages.html" class="btn btn-primary">View All 35+ Packages <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">Why Dream Travel & Tours</span>
+      <h2>Travel Planning, Without the Headache</h2>
+      <p>We've spent over a decade turning "someday" into a stamped passport. Here's what you get with every booking.</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+        <h3>Best Price Guarantee</h3>
+        <p>Transparent, all-inclusive pricing — no hidden fees or surprise charges at checkout.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>24/7 Real Support</h3>
+        <p>A real human on call around the clock, before, during and after your trip.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <h3>Secure Booking</h3>
+        <p>Bank-level encrypted payments and trusted partner hotels and airlines worldwide.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+        <h3>Flexible & Custom</h3>
+        <p>Every package can be tailored — extend a stay, add a city, or build one from scratch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head-row">
+      <div>
+        <span class="eyebrow-sm">Top Destinations</span>
+        <h2>Where Will Your <em>Dream</em> Take You?</h2>
+      </div>
+      <a href="destinations.html" class="view-all">View all destinations</a>
+    </div>
+    <div class="carousel">
+      <div class="dest-card theme-jungle" style="background-image:url('https://images.pexels.com/photos/15083318/pexels-photo-15083318.jpeg?auto=compress&cs=tinysrgb&w=700');">
+        <div class="dest-overlay">
+          <i class="fa-solid fa-umbrella-beach dest-icon"></i>
+          <h3>Bali, Indonesia</h3>
+          <p>Beaches, rice terraces and island calm.</p>
+          <div class="dest-price">From NZ$1,399</div>
+        </div>
+      </div>
+      <div class="dest-card theme-sunset" style="background-image:url('https://images.pexels.com/photos/30970845/pexels-photo-30970845.jpeg?auto=compress&cs=tinysrgb&w=700');">
+        <div class="dest-overlay">
+          <i class="fa-solid fa-place-of-worship dest-icon"></i>
+          <h3>Bangkok, Thailand</h3>
+          <p>Street food, temples and vibrant markets.</p>
+          <div class="dest-price">From NZ$1,599</div>
+        </div>
+      </div>
+      <div class="dest-card theme-ocean" style="background-image:url('https://images.pexels.com/photos/26087992/pexels-photo-26087992.jpeg?auto=compress&cs=tinysrgb&w=700');">
+        <div class="dest-overlay">
+          <i class="fa-solid fa-water dest-icon"></i>
+          <h3>Fiji Islands</h3>
+          <p>Overwater bures and endless coral reefs.</p>
+          <div class="dest-price">From NZ$1,299</div>
+        </div>
+      </div>
+      <div class="dest-card theme-desert" style="background-image:url('https://images.pexels.com/photos/12352560/pexels-photo-12352560.jpeg?auto=compress&cs=tinysrgb&w=700');">
+        <div class="dest-overlay">
+          <i class="fa-solid fa-city dest-icon"></i>
+          <h3>Dubai, UAE</h3>
+          <p>Skyscrapers meet desert adventure.</p>
+          <div class="dest-price">From NZ$2,199</div>
+        </div>
+      </div>
+      <div class="dest-card theme-forest" style="background-image:url('https://images.pexels.com/photos/797727/pexels-photo-797727.jpeg?auto=compress&cs=tinysrgb&w=700');">
+        <div class="dest-overlay">
+          <i class="fa-solid fa-mountain-sun dest-icon"></i>
+          <h3>Queenstown, New Zealand</h3>
+          <p>Alpine lakes and adrenaline adventure.</p>
+          <div class="dest-price">From NZ$1,499</div>
+        </div>
+      </div>
+      <div class="dest-card theme-royal" style="background-image:url('https://images.pexels.com/photos/37405426/pexels-photo-37405426.jpeg?auto=compress&cs=tinysrgb&w=700');">
+        <div class="dest-overlay">
+          <i class="fa-solid fa-landmark dest-icon"></i>
+          <h3>Paris, France</h3>
+          <p>Cobblestone charm and iconic landmarks.</p>
+          <div class="dest-price">From NZ$3,299</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-dark">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">How It Works</span>
+      <h2>Booking Your Dream Trip in <em>3 Easy Steps</em></h2>
+      <p>No stress, no confusion — just a holiday worth packing for.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Choose Your Package</h3>
+        <p>Browse 35+ curated packages or tell us your dream destination and budget.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Customize It</h3>
+        <p>Add extra nights, upgrade your stay, or tweak the itinerary with our travel experts.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Book & Fly</h3>
+        <p>Secure your trip with a small deposit and receive your full itinerary instantly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <span class="eyebrow-sm">Why Travel With Us</span>
+        <h2>Experience <em>Dream Travel</em></h2>
+        <p style="color:var(--text-light);font-size:1.02rem;margin-top:10px;">Your journey with us marks the beginning of something extraordinary. From our home base in Auckland, we extend real hospitality and honest planning to ensure every step of your trip feels as good as the destination itself.</p>
+        <div class="badge-row">
+          <div class="mini-badge"><i class="fa-solid fa-award" style="color:var(--gold-dark);"></i> 10+ Years Experience</div>
+          <div class="mini-badge"><i class="fa-solid fa-users" style="color:var(--gold-dark);"></i> 12,000+ Happy Travellers</div>
+          <div class="mini-badge"><i class="fa-solid fa-suitcase" style="color:var(--gold-dark);"></i> 35+ Curated Packages</div>
+        </div>
+      </div>
+      <div class="grid grid-2" style="gap:20px;">
+        <div class="visual-block theme-ocean" style="min-height:190px;font-size:3rem;">🧳</div>
+        <div class="visual-block theme-sunset" style="min-height:190px;font-size:3rem;margin-top:46px;">🌅</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="promo-panel">
+      <h3>Planning a Group Trip or Honeymoon?</h3>
+      <p>Our travel consultants can build a fully customised itinerary for groups, weddings and honeymoons — with group discounts and dedicated planning support from start to finish.</p>
+      <a href="contact.html" class="link-gold">Enquire about group travel</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">Traveller Stories</span>
+      <h2>Loved by Thousands of <em>Kiwi</em> Travellers</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Our Bali honeymoon was perfect down to the last detail. The villa upgrade they arranged made it unforgettable."</p>
+        <div class="t-person">
+          <div class="t-avatar">R</div>
+          <div>
+            <div class="t-name">Rachel M.</div>
+            <div class="t-loc">Auckland, NZ</div>
+          </div>
+        </div>
+      </div>
+      <div class="card testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Booked the European Dream package for our 20th anniversary. Every hotel and transfer was spot on — zero stress."</p>
+        <div class="t-person">
+          <div class="t-avatar">D</div>
+          <div>
+            <div class="t-name">David & Lisa T.</div>
+            <div class="t-loc">Wellington, NZ</div>
+          </div>
+        </div>
+      </div>
+      <div class="card testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The team customized our Thailand trip to include Chiang Mai last minute. Real people, real help, real fast."</p>
+        <div class="t-person">
+          <div class="t-avatar">S</div>
+          <div>
+            <div class="t-name">Sarah K.</div>
+            <div class="t-loc">Hamilton, NZ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Have a Destination in Mind?</h2>
+      <p>Tell us where you want to go and we'll build a custom package around your budget, dates and travel style.</p>
+      <a href="contact.html" class="btn btn-primary" style="background:var(--white);color:var(--gold-dark);box-shadow:none;">Request a Custom Package</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-light" style="padding-top:0;">
+  <div class="container">
+    <div class="newsletter">
+      <div>
+        <h3>Get Deals Before Everyone Else</h3>
+        <p>Join 12,000+ travellers getting the best package deals straight to their inbox.</p>
+      </div>
+      <form class="newsletter-form" data-demo-form>
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="mega-footer">
+  <div class="container">
+    <div class="footer-links">
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="packages.html">Tour Packages</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="contact.html">Booking Help</a></li>
+          <li><a href="#">Cancellation Policy</a></li>
+          <li><a href="#">Travel Insurance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Level 2, 24 Queen Street, Auckland CBD, Auckland 1010, NZ</li>
+          <li><i class="fa-solid fa-phone"></i> +64 9 887 1234</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@dreamtravelandtours.co.nz</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-cta-row">
+      <div>
+        <h4>Need Help? Get in Touch</h4>
+        <p>Questions about a booking? Our team is here for you.</p>
+        <a href="contact.html" class="btn-pill-outline">Contact Us</a>
+      </div>
+      <div>
+        <h4>Subscribe to Our Deals</h4>
+        <p>Exclusive package discounts delivered to your inbox.</p>
+        <a href="#" class="btn-pill-outline">Subscribe</a>
+      </div>
+      <div>
+        <h4>We Love Your Feedback</h4>
+        <p>Tell us about your trip — the good and the honest.</p>
+        <a href="contact.html" class="btn-pill-outline">Give Feedback</a>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>Follow along for deals, destinations and inspiration.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://wa.me/64218871234" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <p>&copy; 2026 Dream Travel & Tours. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></a>
+<script src="js/script.js"></script>
+</body>
+</html>

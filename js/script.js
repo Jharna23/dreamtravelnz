@@ -210,4 +210,40 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  /* Contact page: "Send Message" builds a WhatsApp message and opens it */
+  var contactForm = document.getElementById('contactWhatsappForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var get = function (id) {
+        var el = document.getElementById(id);
+        return el ? el.value.trim() : '';
+      };
+      var name = get('fullName');
+      var email = get('email');
+      var phone = get('phone');
+      var pkg = get('package');
+      var dates = get('dates');
+      var travellers = get('travellers');
+      var message = get('message');
+
+      var lines = ['Hi, I\'d like to get in touch.'];
+      if (name) lines.push('Name: ' + name);
+      if (email) lines.push('Email: ' + email);
+      if (phone) lines.push('Phone: ' + phone);
+      if (pkg && pkg !== 'Not sure yet') lines.push('Interested Package: ' + pkg);
+      if (dates) lines.push('Preferred Dates: ' + dates);
+      if (travellers) lines.push('Travellers: ' + travellers);
+      if (message) lines.push('Message: ' + message);
+
+      var text = lines.join('\n');
+      var waUrl = 'https://wa.me/64275540954?text=' + encodeURIComponent(text);
+
+      var successEl = contactForm.querySelector('.form-success');
+      if (successEl) successEl.style.display = 'block';
+
+      window.open(waUrl, '_blank', 'noopener');
+    });
+  }
+
 });
